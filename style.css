@@ -69,7 +69,7 @@ footer,
 .actions,
 .tools div,
 .tools span,
-.status,
+.location,
 .btn {
   display: flex;
   align-items: center;
@@ -92,7 +92,7 @@ header {
   gap: 12px;
 }
 .actions button,
-.status,
+.location,
 nav,
 #services article {
   background: var(--paper);
@@ -309,34 +309,67 @@ em {
   width: 20%;
   max-width: 245px;
 }
-.status,
+.location,
 .btn {
   border-radius: 50px;
   justify-content: center;
   gap: 12px;
 }
-.status {
+.location {
   font-size: 15px;
   padding: 10px 18px;
 }
-.status:before {
-  content: "";
-  width: 11px;
-  height: 11px;
-  background: #81ba40;
-  border-radius: 50%;
-  box-shadow:
-    0 0 0 4px #a6ce6a52,
-    0 0 12px #91cd48;
+
+.location {
+  gap: 8px;
+  animation: drift 4s ease-in-out infinite alternate;
 }
-.work {
-  position: absolute;
-  top: calc(59% + 80px);
-  right: 72%;
-  width: 185px;
-  text-align: center;
-  font-weight: 500;
-  font-size: 16px;
+.location svg {
+  color: var(--olive);
+}
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: #fffce9;
+  background: radial-gradient(circle at 32% 12%, #748f4d, #48612d 62%, #354a21);
+  box-shadow:
+    inset 0 2px 3px #ffffff85,
+    inset 0 -3px 5px #20321370,
+    0 3px 0 #30431d,
+    0 9px 13px #24311340;
+  animation: drift 3s ease-in-out infinite alternate;
+  transition:
+    transform 0.22s,
+    filter 0.22s;
+  outline-color: var(--ink);
+}
+.socials a:nth-child(2) {
+  animation-delay: -1s;
+}
+.socials a:nth-child(3) {
+  animation-delay: -2s;
+}
+@keyframes drift {
+  to {
+    translate: 0 -4px;
+  }
+}
+.socials a:is(:hover, :focus-visible) {
+  animation-play-state: paused;
+  transform: translateY(-4px) scale(1.08);
+  filter: brightness(1.13);
+}
+.socials a:active {
+  transform: translateY(2px) scale(0.96);
 }
 .btn {
   display: inline-flex;
@@ -695,7 +728,7 @@ footer {
   h1 {
     top: 16%;
   }
-  .status {
+  .location {
     font-size: 14px;
     padding: 9px 13px;
   }
@@ -763,10 +796,6 @@ footer {
   .intro {
     margin-top: -6%;
     z-index: 1;
-  }
-  .work {
-    position: static;
-    margin-top: 22px;
   }
   .pitch {
     margin-top: 18px;
