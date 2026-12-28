@@ -511,6 +511,13 @@ article p,
   background: linear-gradient(135deg, #ded9fd, #faf9ff);
   color: #352c4a;
 }
+.chat:hover {
+  text-decoration: none;
+}
+.chat:is(:hover, :focus-visible) strong {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
 .chat span {
   background: white;
   padding: 9px 14px;
