@@ -598,6 +598,23 @@ article p,
   text-align: left;
   margin-bottom: 25px;
 }
+.resume {
+  background: #e7f7ba;
+  color: #202915;
+  box-shadow: 0 5px 0 #93ac65;
+  font-weight: 700;
+  padding: 16px 22px;
+}
+.resume span {
+  border-left: 1px solid #46592b66;
+  padding-left: 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.resume:focus-visible {
+  outline-color: white;
+  outline-offset: 8px;
+}
 #experience {
   align-self: center;
 }
@@ -665,6 +682,7 @@ dd {
 }
 #services h3 {
   font-size: 30px;
+  text-wrap: balance;
 }
 #services p {
   margin-bottom: 0;
@@ -897,6 +915,15 @@ footer {
   }
 }
 @media (max-width: 370px) {
+  .resume {
+    padding: 14px;
+    gap: 7px;
+    font-size: 15px;
+  }
+  .resume span {
+    padding-left: 7px;
+    font-size: 12px;
+  }
   .brand {
     font-size: 22px;
   }
