@@ -1,4 +1,40 @@
 const menu = document.querySelector("#menu");
+const filters = document.querySelector(".filters");
+const projects = document.querySelectorAll(".projects article");
+filters.hidden = false;
+for (const button of filters.querySelectorAll("button")) {
+  button.onclick = () => {
+    const category = button.dataset.filter;
+    filters.querySelector('[aria-pressed="true"]').setAttribute("aria-pressed", "false");
+    button.setAttribute("aria-pressed", "true");
+    for (const project of projects) {
+      project.hidden = category !== "all" && project.dataset.category !== category;
+    }
+  };
+}
+
+if (navigator.clipboard?.writeText) {
+  for (const link of document.querySelectorAll(".projects a.preview")) {
+    const actions = link.closest("article").querySelector(".project-actions");
+    const copy = document.createElement("button");
+    copy.type = "button";
+    copy.textContent = "Copy link";
+    copy.setAttribute("aria-live", "polite");
+    let reset;
+    copy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(link.href);
+        copy.textContent = "Copied!";
+      } catch {
+        window.prompt("Copy this project link", link.href);
+      }
+      clearTimeout(reset);
+      reset = setTimeout(() => (copy.textContent = "Copy link"), 2000);
+    };
+    actions.append(copy);
+  }
+}
+
 const theme = document.querySelector("#theme");
 function setTheme(dark) {
   document.documentElement.classList.toggle("dark", dark);

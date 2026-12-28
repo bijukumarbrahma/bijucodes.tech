@@ -202,59 +202,77 @@
         </div>
       </div>
       <section id="projects" class="wrap">
-        <h2>Featured project</h2>
-        <article class="feature">
-          <div>
-            <h3>BijuAsks</h3>
-            <p>
-              Pick a category, race the clock and try to beat your best score. I
-              built this quiz app with a leaderboard so friends can compare
-              results.
-            </p>
-            <a class="btn" href="https://bijuasks.netlify.app">Play quiz ↗</a>
-            <a class="source" href="https://github.com/bijukumarbrahma/BijuAsks"
-              >Source ↗</a
-            >
-          </div>
-          <a class="screen" href="https://bijuasks.netlify.app"
-            ><i class="shape moss"></i><i class="shape knot"></i
-            ><img
-              loading="lazy"
-              src="assets/quiz.webp"
-              alt="Play BijuAsks"
-              width="1100"
-              height="711"
-          /></a>
-        </article>
-        <h2>Selected work</h2>
-        <div class="grid">
-          <article>
-            <a
-              class="preview chat"
-              href="https://daivyai.bijucodes.tech/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Visit Daivy AI (opens in a new tab)"
-            >
-              <strong>✳ Daivy AI</strong>
-              <span>How does binary search work?</span>
-              <span>Start in the middle of a sorted list.</span>
+        <h2>Featured projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI tools</button>
+          <button type="button" data-filter="games" aria-pressed="false">Games</button>
+          <button type="button" data-filter="apps" aria-pressed="false">Apps</button>
+        </div>
+        <div class="grid projects">
+          <article data-category="ai">
+            <a class="preview" href="https://daivyai.bijucodes.tech/" target="_blank" rel="noopener noreferrer" aria-label="Visit Daivy AI (opens in a new tab)">
+              <img loading="lazy" src="assets/daivy.png" alt="" width="1152" height="744" />
             </a>
             <h3>Daivy AI</h3>
-            <p>
-              Ask my AI assistant to explain a concept, walk through your code
-              or brainstorm ideas for your next project.
-            </p>
-            <a
-              class="btn"
-              href="https://daivyai.bijucodes.tech/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Ask Daivy AI (opens in a new tab)"
-              >Ask Daivy AI ↗</a
-            >
+            <p>Ask my AI assistant to explain a concept, help with code or brainstorm your next project.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://daivyai.bijucodes.tech/" target="_blank" rel="noopener noreferrer">Ask Daivy AI ↗</a>
+            </div>
           </article>
-          <article>
+          <article data-category="ai">
+            <a class="preview" href="https://explorepdf-ai.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit ExplorePDF AI (opens in a new tab)">
+              <img loading="lazy" src="assets/explorepdf.png" alt="" width="1152" height="744" />
+            </a>
+            <h3>ExplorePDF AI</h3>
+            <p>Upload a PDF, ask questions about the text and use the study tools to review what you’ve read.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://explorepdf-ai.vercel.app/" target="_blank" rel="noopener noreferrer">Explore a PDF ↗</a>
+              <a class="source" href="https://github.com/bijukumarbrahma/explorepdf-ai">Source ↗</a>
+            </div>
+          </article>
+          <article data-category="games">
+            <a class="preview" href="https://cloudline-arcade.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Cloudline Arcade (opens in a new tab)">
+              <img loading="lazy" src="assets/cloudline.png" alt="" width="1152" height="744" />
+            </a>
+            <h3>Cloudline Arcade</h3>
+            <p>Fly through pixel skies with a single button and see how far you can go.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://cloudline-arcade.vercel.app/" target="_blank" rel="noopener noreferrer">Play Cloudline ↗</a>
+            </div>
+          </article>
+          <article data-category="ai">
+            <a class="preview" href="https://pixelproof-ai-detector.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit PixelProof (opens in a new tab)">
+              <img loading="lazy" src="assets/pixelproof.png" alt="" width="1152" height="744" />
+            </a>
+            <h3>PixelProof</h3>
+            <p>Upload an image to check for signs of AI generation and get a confidence estimate.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://pixelproof-ai-detector.vercel.app/" target="_blank" rel="noopener noreferrer">Check an image ↗</a>
+            </div>
+          </article>
+          <article data-category="apps">
+            <a class="preview" href="https://only-us-gamma.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Our Orbit (opens in a new tab)">
+              <img loading="lazy" src="assets/orbit.png" alt="" width="1152" height="744" />
+            </a>
+            <h3>Our Orbit</h3>
+            <p>Sign in with Google to chat in real time, leave notes in a shared feed and manage your profile.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://only-us-gamma.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Our Orbit ↗</a>
+            </div>
+          </article>
+          <article data-category="games">
+            <a class="preview" href="https://bijuasks.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit BijuAsks (opens in a new tab)">
+              <img loading="lazy" src="assets/quiz.webp" alt="" width="1100" height="711" />
+            </a>
+            <h3>BijuAsks</h3>
+            <p>Pick a category, race the clock and compare your score with friends on the leaderboard.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://bijuasks.netlify.app/" target="_blank" rel="noopener noreferrer">Play quiz ↗</a>
+              <a class="source" href="https://github.com/bijukumarbrahma/BijuAsks">Source ↗</a>
+            </div>
+          </article>
+          <article data-category="apps">
             <div class="preview fitness" aria-hidden="true">
               <strong>Weekly activity</strong>
               <div class="bars">
@@ -263,18 +281,29 @@
               Mon　 Tue　 Wed　 Thu　 Fri　 Sat　 Sun
             </div>
             <h3>Fitness Tracker</h3>
-            <p>
-              A workout log with progress charts, calorie tracking and streaks
-              to help build a routine.
-            </p>
-            <a
-              class="source"
-              href="https://github.com/bijukumarbrahma/Fitness-Tracker"
-              >View source ↗</a
-            >
+            <p>Log workouts, track calories and follow your progress with weekly charts and streaks.</p>
+            <div class="project-actions">
+              <a class="btn" href="https://github.com/bijukumarbrahma/Fitness-Tracker" target="_blank" rel="noopener noreferrer">View source ↗</a>
+            </div>
+          </article>
+          <article data-category="apps">
+            <div class="preview spam" aria-hidden="true">
+              <svg width="84" height="72" viewBox="0 0 84 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round">
+                <rect x="4" y="8" width="68" height="50" rx="8"/>
+                <path d="M6 13 38 37 70 13"/>
+                <circle cx="63" cy="50" r="18" fill="#ffe6cb"/>
+                <path d="M63 39v13m0 4v5"/>
+              </svg>
+              <strong>Spam Detector</strong>
+            </div>
+            <h3>Spam Detector</h3>
+            <p>A tool for flagging potential spam in messages. The live demo is currently unavailable.</p>
+            <div class="project-actions">
+              <a class="btn" href="#contact">Ask about this project</a>
+            </div>
           </article>
         </div>
-        <a class="folio" href="https://github.com/bijukumarbrahma/New-Portfolio"
+        <a class="folio" href="https://github.com/bijukumarbrahma/bijucodes.tech"
           >See how I built this portfolio ↗</a
         >
       </section>
