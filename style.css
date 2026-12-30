@@ -531,35 +531,6 @@ article p,
   background: #ffe6cb;
   color: #853b22;
 }
-.fitness {
-  background: #222d20;
-  color: #eef1df;
-}
-.bars {
-  display: flex;
-  align-items: end;
-  width: min(80%, 294px);
-  justify-content: space-around;
-  height: 90px;
-}
-.bars b {
-  width: 9%;
-  height: 44%;
-  background: #b8e270;
-  border-radius: 6px 6px 0 0;
-}
-.bars b:nth-child(even) {
-  height: 70%;
-}
-.bars b:nth-child(3) {
-  height: 25%;
-}
-.bars b:nth-child(6) {
-  height: 100%;
-}
-.bars b:last-child {
-  height: 56%;
-}
 .folio {
   display: table;
   margin: 75px auto 0;
